@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:5000/api";
-
+const API_URL = "https://medicare-4cjd.onrender.com/api";
 // Common API response handler
 const handleResponse = async (response) => {
   const data = await response.json();
