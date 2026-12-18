@@ -1,0 +1,73 @@
+.add-medicine-content {
+  padding: 30px;
+}
+
+.add-medicine-content h1 {
+  color: #142B45;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.add-medicine-content > p {
+  color: #64748B;
+  margin-bottom: 25px;
+}
+
+.medicine-form-card {
+  background: #FFFFFF;
+  max-width: 750px;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.medicine-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.medicine-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E293B;
+  margin-top: 10px;
+}
+
+.medicine-form input,
+.medicine-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  outline: none;
+  background: #FFFFFF;
+  color: #1E293B;
+}
+
+.medicine-form input:focus,
+.medicine-form textarea:focus {
+  border-color: #0D9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
+}
+
+.medicine-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.save-medicine-btn {
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0D9488;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.save-medicine-btn:hover {
+  background: #0F766E;
+}
