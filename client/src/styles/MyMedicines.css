@@ -1,0 +1,101 @@
+.medicines-content {
+  padding: 30px;
+}
+
+.medicines-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.medicines-header h1 {
+  color: #142B45;
+  font-size: 28px;
+}
+
+.medicines-header p {
+  color: #64748B;
+  margin-top: 8px;
+}
+
+.medicine-search {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px 15px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  outline: none;
+}
+
+.medicine-search:focus {
+  border-color: #0D9488;
+}
+
+.medicines-table-card {
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.medicines-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.medicines-table th,
+.medicines-table td {
+  padding: 18px;
+  text-align: left;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.medicines-table th {
+  background: #F8FAFC;
+  color: #64748B;
+  font-size: 13px;
+}
+
+.medicines-table td {
+  color: #1E293B;
+  font-size: 14px;
+}
+
+.medicine-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.status-taken {
+  background: #DCFCE7;
+  color: #15803D;
+}
+
+.medicine-actions button {
+  border: none;
+  background: none;
+  margin-right: 12px;
+  font-weight: 600;
+}
+
+.edit-medicine {
+  color: #0D9488;
+}
+
+.delete-medicine {
+  color: #EF4444;
+}
+.status-missed {
+  background: #FEE2E2;
+  color: #DC2626;
+}
